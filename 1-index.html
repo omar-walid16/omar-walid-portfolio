@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Omar Walid — Websites for small businesses</title>
+<meta name="description" content="Omar Walid builds fast, mobile-first websites and small web apps for shops, clinics and small businesses in Egypt. Fixed quote before any work starts.">
+<meta name="author" content="Omar Walid">
+<meta name="theme-color" content="#08090c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308090c'/%3E%3Ctext x='32' y='43' font-family='-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='700' fill='%232ee6a8' text-anchor='middle'%3EOW%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://omar-walid-17.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Omar Walid">
+<meta property="og:url" content="https://omar-walid-17.vercel.app/">
+<meta property="og:title" content="Omar Walid — Websites for small businesses">
+<meta property="og:description" content="Websites for shops, clinics and small businesses: fast on a phone, easy to contact you from. Fixed quote before any work starts.">
+<meta property="og:image" content="https://omar-walid-17.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Omar Walid — websites for small businesses">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Omar Walid — Websites for small businesses">
+<meta name="twitter:description" content="Websites for shops, clinics and small businesses: fast on a phone, easy to contact you from.">
+<meta name="twitter:image" content="https://omar-walid-17.vercel.app/og.png">
+<style>
+  :root{
+    --bg:#08090c; --bg-2:#0b0e12; --card:#0f1318; --line:rgba(255,255,255,.08);
+    --line-2:rgba(255,255,255,.14); --text:#e9eef3; --muted:#94a3b1;
+    --mint:#2ee6a8; --blue:#4d9dff; --radius:16px;
+    --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    --wrap:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--text);font-family:var(--font);
+    font-size:16.5px;line-height:1.65;-webkit-font-smoothing:antialiased;
+    background-image:radial-gradient(900px 500px at 80% -10%,rgba(46,230,168,.10),transparent 70%),
+                     radial-gradient(700px 420px at 0% 5%,rgba(77,157,255,.09),transparent 70%);
+    background-repeat:no-repeat;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{line-height:1.15;letter-spacing:-.02em;margin:0}
+  .wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 22px}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--mint);color:#04120c;padding:10px 16px;border-radius:0 0 10px 0;z-index:200;font-weight:600}
+  .skip:focus{left:0}
+  :focus-visible{outline:2px solid var(--mint);outline-offset:3px;border-radius:6px}
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:100;background:rgba(8,9,12,.78);
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.01em;font-size:1.02rem}
+  .brand .dot{width:9px;height:9px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(46,230,168,.16)}
+  .brand span.role{color:var(--muted);font-weight:500;font-size:.86rem;margin-left:2px}
+  nav{display:flex;align-items:center;gap:4px}
+  nav a{padding:8px 12px;border-radius:9px;color:var(--muted);font-size:.92rem;font-weight:500;transition:color .15s,background .15s}
+  nav a:hover{color:var(--text);background:rgba(255,255,255,.05)}
+  nav a.active{color:var(--text)}
+  nav a.active::after{content:"";display:block;height:2px;margin-top:5px;border-radius:2px;background:var(--mint)}
+  .cta{
+    display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;
+    background:var(--mint);color:#04120c;font-weight:650;font-size:.92rem;white-space:nowrap;
+    transition:transform .15s,box-shadow .15s;
+  }
+  .cta:hover{transform:translateY(-1px);box-shadow:0 10px 26px -12px rgba(46,230,168,.9)}
+  .burger{display:none;background:none;border:1px solid var(--line-2);color:var(--text);border-radius:10px;padding:9px 11px;font-size:1rem;cursor:pointer}
+  @media (max-width:880px){
+    nav{
+      position:absolute;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;
+      background:#0b0e12;border-bottom:1px solid var(--line);padding:10px 18px 18px;display:none;
+    }
+    nav.open{display:flex}
+    nav a{padding:12px 10px}
+    nav a.active::after{display:none}
+    .burger{display:block}
+    header .cta{display:none}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(36px,5vw,64px)}
+  .hero-grid{display:grid;grid-template-columns:1.35fr .9fr;gap:clamp(24px,4vw,56px);align-items:center}
+  .pill{
+    display:inline-flex;align-items:center;gap:9px;padding:7px 14px;border:1px solid rgba(46,230,168,.32);
+    border-radius:999px;background:rgba(46,230,168,.07);color:#9ff3d4;font-size:.8rem;font-weight:550;
+    letter-spacing:.02em;text-transform:uppercase;
+  }
+  .pill i{width:7px;height:7px;border-radius:50%;background:var(--mint);animation:pulse 2.4s infinite}
+  @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(46,230,168,.55)}50%{box-shadow:0 0 0 6px rgba(46,230,168,0)}}
+  h1{font-size:clamp(2.1rem,5vw,3.5rem);font-weight:750;margin:22px 0 0;letter-spacing:-.03em}
+  h1 .accent{color:var(--mint)}
+  .lede{color:var(--muted);font-size:clamp(1rem,1.6vw,1.13rem);max-width:52ch;margin:20px 0 0}
+  .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid transparent;transition:transform .15s,background .15s,border-color .15s}
+  .btn-primary{background:var(--mint);color:#04120c}
+  .btn-primary:hover{transform:translateY(-1px)}
+  .btn-ghost{border-color:var(--line-2);color:var(--text)}
+  .btn-ghost:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.24)}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+  .chip{
+    font-size:.8rem;color:#c3d0da;border:1px solid var(--line);background:rgba(255,255,255,.03);
+    padding:5px 11px;border-radius:999px;white-space:nowrap;
+  }
+  .panel{
+    border:1px solid var(--line);border-radius:22px;padding:22px;background:
+      linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.01));
+    box-shadow:0 30px 60px -40px #000;
+  }
+  .panel h3{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:650}
+  .panel ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:13px}
+  .panel li{display:flex;justify-content:space-between;gap:14px;font-size:.9rem;padding-bottom:13px;border-bottom:1px solid var(--line)}
+  .panel li:last-child{border-bottom:0;padding-bottom:0}
+  .panel li b{font-weight:600;text-align:right;color:#dbe6ee}
+  .panel li span{color:var(--muted)}
+  .panel .mini{font-family:var(--mono);font-size:.78rem;color:#8ef0cd;background:rgba(46,230,168,.07);border:1px solid rgba(46,230,168,.18);border-radius:10px;padding:10px 12px;margin-top:18px;overflow-wrap:anywhere}
+
+  /* ---------- stats ---------- */
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:clamp(36px,5vw,64px)}
+  .stat{background:var(--bg-2);padding:22px 20px;text-align:center}
+  .stat b{display:block;font-size:1.6rem;font-weight:700;letter-spacing:-.02em;color:#fff}
+  .stat span{font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+
+  /* ---------- sections ---------- */
+  section{padding:clamp(56px,8vw,104px) 0;scroll-margin-top:76px}
+  .sec-head{max-width:64ch;margin-bottom:clamp(28px,4vw,44px)}
+  .kicker{font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mint);font-weight:650;margin:0 0 12px}
+  h2{font-size:clamp(1.6rem,3.2vw,2.3rem);font-weight:700}
+  .sec-head p{color:var(--muted);margin:14px 0 0}
+
+  /* ---------- about ---------- */
+  .about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(28px,5vw,64px);align-items:start}
+  .about-grid p{color:#c3ced8;margin:0 0 16px}
+  .about-grid p:last-child{margin-bottom:0}
+  .aside{border-left:2px solid rgba(46,230,168,.35);padding-left:20px}
+  .aside h3{font-size:.98rem;font-weight:650;margin-bottom:10px}
+  .aside p{color:var(--muted);font-size:.93rem;margin:0}
+
+  /* ---------- skills ---------- */
+  .skill-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .skill-card{border:1px solid var(--line);border-radius:var(--radius);padding:22px;background:var(--bg-2)}
+  .skill-card h3{font-size:.95rem;font-weight:650;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+  .skill-card h3 em{width:6px;height:6px;border-radius:50%;background:var(--mint);font-style:normal}
+  .tags{display:flex;flex-wrap:wrap;gap:8px}
+
+  /* ---------- projects ---------- */
+  .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .card{
+    border:1px solid var(--line);border-radius:18px;background:var(--bg-2);overflow:hidden;
+    display:flex;flex-direction:column;transition:border-color .2s,transform .2s;
+  }
+  .card:hover{border-color:rgba(46,230,168,.35);transform:translateY(-2px)}
+  .thumb{position:relative;aspect-ratio:16/9;border-bottom:1px solid var(--line);overflow:hidden}
+  .thumb img{width:100%;height:100%;object-fit:cover;display:block;background:var(--card)}
+  .t-api pre{margin:0;font-family:var(--mono);font-size:.72rem;line-height:1.95;color:#7fe9c2;white-space:pre}
+  .thumb .bar3{position:absolute;inset:0 0 auto 0;height:26px;background:rgba(255,255,255,.05);display:flex;align-items:center;gap:5px;padding:0 10px;border-bottom:1px solid rgba(255,255,255,.06)}
+  .thumb .bar3 i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.22)}
+  .thumb .body{position:absolute;inset:26px 0 0 0;padding:14px}
+  .t-movies{background:radial-gradient(120% 120% at 20% 0%,#1b2436,#0b0e14)}
+  .t-movies .body{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+  .t-movies .body i{display:block;border-radius:5px;background:linear-gradient(160deg,#2b3a55,#16202f);border:1px solid rgba(255,255,255,.06)}
+  .t-api{background:radial-gradient(120% 120% at 80% 0%,#122a24,#0b0e14)}
+  .t-api .body{font-family:var(--mono);font-size:.72rem;color:#7fe9c2;display:grid;gap:6px;align-content:start}
+  .t-api .body i{display:block;height:8px;border-radius:4px;background:rgba(46,230,168,.22)}
+  .t-weather{background:radial-gradient(120% 120% at 20% 10%,#0f3040,#0b0e14)}
+  .t-weather .body{display:flex;align-items:center;gap:16px}
+  .t-weather .sun{width:52px;height:52px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffe27a,#f5a623);box-shadow:0 0 40px rgba(245,166,35,.45)}
+  .t-weather .lines{display:grid;gap:7px;flex:1}
+  .t-weather .lines i{display:block;height:9px;border-radius:5px;background:rgba(255,255,255,.14)}
+  .t-weather .lines i:first-child{width:55%;height:20px;background:rgba(255,255,255,.28)}
+  .t-crud{background:radial-gradient(120% 120% at 80% 10%,#1b2033,#0b0e14)}
+  .t-crud .body{display:grid;gap:7px;align-content:start}
+  .t-crud .body i{display:block;height:14px;border-radius:5px;background:rgba(255,255,255,.09)}
+  .t-crud .body i:first-child{background:rgba(77,157,255,.35)}
+  .t-clients{background:radial-gradient(120% 120% at 20% 90%,#241a2e,#0b0e14)}
+  .t-clients .body{display:grid;gap:9px;align-content:start}
+  .t-clients .row{display:flex;align-items:center;gap:9px}
+  .t-clients .row u{width:18px;height:18px;border-radius:50%;background:rgba(190,140,255,.35);flex:none}
+  .t-clients .row i{display:block;height:8px;border-radius:4px;background:rgba(255,255,255,.13);flex:1}
+  .t-login{background:radial-gradient(120% 120% at 50% 0%,#1a2b2a,#0b0e14)}
+  .t-login .body{display:grid;place-content:center;gap:8px}
+  .t-login .body i{display:block;height:12px;width:150px;border-radius:5px;background:rgba(255,255,255,.11)}
+  .t-login .body i:nth-child(3){background:rgba(46,230,168,.4);width:70px}
+  .card-body{padding:20px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .card-body h3{font-size:1.05rem;font-weight:650}
+  .card-body p{color:var(--muted);font-size:.92rem;margin:0}
+  .card-links{display:flex;gap:16px;margin-top:auto;padding-top:6px}
+  .card-links a{font-size:.87rem;font-weight:600;color:var(--mint);display:inline-flex;align-items:center;gap:6px}
+  .card-links a.ghost{color:#9fb0bd}
+  .card-links a:hover{text-decoration:underline;text-underline-offset:3px}
+
+  /* ---------- services ---------- */
+  .services{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .svc{border:1px solid var(--line);border-radius:var(--radius);padding:24px;background:var(--bg-2)}
+  .svc .ic{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:rgba(46,230,168,.1);border:1px solid rgba(46,230,168,.22);margin-bottom:14px}
+  .svc .ic svg{width:19px;height:19px;fill:none;stroke:var(--mint);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .svc h3{font-size:1rem;font-weight:650;margin-bottom:8px}
+  .svc p{color:var(--muted);font-size:.92rem;margin:0}
+
+  /* ---------- pricing ---------- */
+  .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+  .plan{border:1px solid var(--line);border-radius:18px;padding:26px 22px;background:var(--bg-2);display:flex;flex-direction:column;position:relative}
+  .plan.featured{border-color:rgba(46,230,168,.45);box-shadow:0 24px 60px -46px rgba(46,230,168,.9)}
+  .plan .badge{position:absolute;top:-12px;left:22px;background:var(--mint);color:#04120c;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+  .plan h3{font-size:1rem;font-weight:650;color:#cfe0ea}
+  .price{font-size:2.1rem;font-weight:750;letter-spacing:-.03em;margin:10px 0 4px}
+  .price small{font-size:.8rem;font-weight:500;color:var(--muted);letter-spacing:0}
+  .plan ul{list-style:none;margin:18px 0 22px;padding:0;display:grid;gap:10px;font-size:.9rem;color:#c3ced8}
+  .plan li{display:flex;gap:9px;align-items:flex-start}
+  .plan li::before{content:"";flex:none;width:15px;height:15px;margin-top:4px;border-radius:50%;background:rgba(46,230,168,.14);border:1px solid rgba(46,230,168,.45)}
+  .plan .btn{margin-top:auto;justify-content:center}
+  .plan-note{color:var(--muted);font-size:.86rem;text-align:center;margin:22px 0 0}
+
+  /* ---------- contact ---------- */
+  .contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .contact-card{border:1px solid var(--line);border-radius:var(--radius);padding:22px;background:var(--bg-2);display:flex;gap:16px;align-items:flex-start;transition:border-color .2s}
+  .contact-card:hover{border-color:rgba(46,230,168,.35)}
+  .contact-card .ic{width:40px;height:40px;flex:none;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.05);border:1px solid var(--line)}
+  .contact-card .ic svg{width:19px;height:19px;fill:none;stroke:#cfe0ea;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .contact-card h3{font-size:.95rem;font-weight:650;margin-bottom:4px}
+  .contact-card p{color:var(--muted);font-size:.9rem;margin:0;overflow-wrap:anywhere}
+  .contact-card b{color:#dbe6ee;font-weight:600}
+  .socials{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+  .socials a{border:1px solid var(--line-2);border-radius:999px;padding:9px 16px;font-size:.87rem;color:#c3d0da;transition:background .15s,border-color .15s}
+  .socials a:hover{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.3)}
+
+  footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:.85rem}
+  .foot{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr}
+    .panel{display:none}
+    .about-grid{grid-template-columns:1fr}
+    .skill-groups{grid-template-columns:1fr}
+    .projects{grid-template-columns:1fr}
+    .services{grid-template-columns:1fr}
+    .plans{grid-template-columns:1fr}
+    .contact-grid{grid-template-columns:1fr}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .stat{padding:14px 10px}
+    .stat b{font-size:1.25rem}
+    .stat span{font-size:.68rem;letter-spacing:.06em}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{animation:none!important;transition:none!important}
+  }
+
+  @media print{
+    html,body{background:#08090c !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    body{background-image:none}
+    header{position:static}
+    .hero{padding-top:18px}
+    section{padding:26px 0}
+    .card,.plan,.svc,.contact-card,.skill-card,.panel,.stats{break-inside:avoid}
+    .projects,.plans,.services,.contact-grid{display:block}
+    .card,.plan,.svc,.contact-card{margin-bottom:14px}
+    a{text-decoration:none}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Omar Walid, home">
+      <span class="dot" aria-hidden="true"></span>Omar Walid <span class="role">Frontend Developer</span>
+    </a>
+    <nav id="nav" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#services">Services</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="cta" href="https://wa.me/201025244641">Let's talk</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Open menu">☰</button>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <span class="pill"><i aria-hidden="true"></i>Available for freelance work</span>
+        <h1>Websites for small businesses that <span class="accent">work on a phone</span>.</h1>
+        <p class="lede">I'm Omar Walid, a frontend developer in Shebin El Kom. Shops, clinics and small companies come to me for a site that loads fast, looks right on a phone, and makes it easy for customers to order, book or message you. You get a fixed quote before any work starts.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#work">See my work →</a>
+          <a class="btn btn-ghost" href="https://wa.me/201025244641">Message me on WhatsApp</a>
+        </div>
+        <div class="hero-meta">
+          <span class="chip">Business sites</span><span class="chip">Online stores</span><span class="chip">Landing pages</span><span class="chip">Speed &amp; mobile fixes</span>
+        </div>
+      </div>
+      <aside class="panel" aria-label="At a glance">
+        <h3>At a glance</h3>
+        <ul>
+          <li><span>What I build</span><b>Business sites &amp; stores</b></li>
+          <li><span>Who for</span><b>Shops, clinics, small teams</b></li>
+          <li><span>Based in</span><b>Shebin El Kom, Egypt</b></li>
+          <li><span>Availability</span><b>Open to projects</b></li>
+        </ul>
+      </aside>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>9</b><span>Projects shipped</span></div>
+      <div class="stat"><b>6</b><span>Live sites</span></div>
+    </div>
+  </div>
+
+  <!-- WORK -->
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Work</p>
+        <h2>Projects you can open right now.</h2>
+        <p>Nine builds from my GitHub. Six are live sites you can click through, the rest are source code. Nothing here is a mockup.</p>
+      </div>
+      <div class="projects">
+
+        <article class="card">
+          <div class="thumb">
+            <img src="p-vantage.webp" width="1440" height="810" loading="lazy" decoding="async" alt="Vantage Audio storefront home page with the Sound, considered. hero and product photography">
+          </div>
+          <div class="card-body">
+            <h3>Vantage Audio</h3>
+            <p>A React storefront for audio gear: filterable catalogue, cart that survives a reload, checkout with order history, accounts and an admin dashboard.</p>
+            <div class="tags">
+              <span class="chip">React</span><span class="chip">Vite</span><span class="chip">Context API</span><span class="chip">CSS</span>
+            </div>
+            <div class="card-links">
+              <a href="https://vantage-audio-store-omars-projects-9593554d.vercel.app" target="_blank" rel="noopener">Live site &#8599;</a>
+              <a class="ghost" href="https://github.com/omar-walid16/vantage-audio-store" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="p-kestrel.webp" width="1440" height="810" loading="lazy" decoding="async" alt="Kestrel analytics dashboard overview with KPI cards, a revenue trend chart and a revenue by channel donut">
+          </div>
+          <div class="card-body">
+            <h3>Kestrel</h3>
+            <p>A React product-analytics dashboard: KPI cards, hand-built SVG charts, a searchable customer table and dark and light themes, with the data mocked in the browser.</p>
+            <div class="tags">
+              <span class="chip">React</span><span class="chip">Vite</span><span class="chip">SVG</span><span class="chip">CSS</span>
+            </div>
+            <div class="card-links">
+              <a href="https://kestrel-analytics-dashboard-omars-projects-9593554d.vercel.app" target="_blank" rel="noopener">Live site &#8599;</a>
+              <a class="ghost" href="https://github.com/omar-walid16/kestrel-analytics-dashboard" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="p-movies.webp" width="1440" height="810" loading="lazy" decoding="async" alt="Movies and Series app home page showing trending movie posters">
+          </div>
+          <div class="card-body">
+            <h3>Movies &amp; Series App</h3>
+            <p>Browse films and TV shows with live data from The Movie Database API, plus login, register and logout flows with protected routes.</p>
+            <div class="tags">
+              <span class="chip">React</span><span class="chip">React Router</span><span class="chip">Axios</span><span class="chip">Bootstrap</span>
+            </div>
+            <div class="card-links">
+              <a href="https://omar-walid16.github.io/Movies-and-Series-React-App/" target="_blank" rel="noopener">Live site ↗</a>
+              <a class="ghost" href="https://github.com/omar-walid16/Movies-and-Series-React-App" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="p-portfolio-old.webp" width="1440" height="810" loading="lazy" decoding="async" alt="Omar Walid's earlier portfolio home page with the I'm Omar Walid Frontend Developer hero">
+          </div>
+          <div class="card-body">
+            <h3>Portfolio v1</h3>
+            <p>My first personal portfolio, built with plain HTML, CSS and Bootstrap while I was learning. It is where I practised layout, animation and shipping something real; this site replaced it.</p>
+            <div class="tags">
+              <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Bootstrap</span><span class="chip">JavaScript</span>
+            </div>
+            <div class="card-links">
+              <a href="https://omar-walid-vercel-portfolio-updated.vercel.app/" target="_blank" rel="noopener">Live site &#8599;</a>
+              <a class="ghost" href="https://github.com/omar-walid16/Omar-Walid-Vercel-Portfolio-updated-" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="p-weather.webp" width="1440" height="810" loading="lazy" decoding="async" alt="Weather app showing the current conditions and humidity for Cairo">
+          </div>
+          <div class="card-body">
+            <h3>Weather App</h3>
+            <p>Search any city and get its current weather from a live API. Built in plain JavaScript and Bootstrap 5, with the fetch and render logic kept small and readable.</p>
+            <div class="tags">
+              <span class="chip">JavaScript</span><span class="chip">Bootstrap 5</span><span class="chip">Weather API</span><span class="chip">HTML/CSS</span>
+            </div>
+            <div class="card-links">
+              <a href="https://omar-walid16.github.io/Weather-App/" target="_blank" rel="noopener">Live site ↗</a>
+              <a class="ghost" href="https://github.com/omar-walid16/Weather-App" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb t-api" aria-hidden="true">
+            <div class="bar3"><i></i><i></i><i></i></div>
+            <div class="body"><pre>POST /api/auth/register
+POST /api/auth/login
+POST /api/auth/logout
+GET  /api/test</pre></div>
+          </div>
+          <div class="card-body">
+            <h3>Movies API backend</h3>
+            <p>The REST API behind the movies app: Express routes with JWT authentication and CORS, deployed on its own so the front end can consume it.</p>
+            <div class="tags">
+              <span class="chip">Express</span><span class="chip">JWT</span><span class="chip">CORS</span><span class="chip">REST</span>
+            </div>
+            <div class="card-links">
+              <a class="ghost" href="https://github.com/omar-walid16/Movies-App-Backend" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="p-products.webp" width="1440" height="810" loading="lazy" decoding="async" alt="Product Management System form and product table with a saved product">
+          </div>
+          <div class="card-body">
+            <h3>Product Management System</h3>
+            <p>A dashboard to create, read, update and delete products, with form validation and table views handled in plain JavaScript.</p>
+            <div class="tags">
+              <span class="chip">JavaScript</span><span class="chip">Bootstrap</span><span class="chip">CRUD</span><span class="chip">HTML/CSS</span>
+            </div>
+            <div class="card-links">
+              <a href="https://omar-walid16.github.io/Crud-Project-Product-Management-System-/" target="_blank" rel="noopener">Live site ↗</a>
+              <a class="ghost" href="https://github.com/omar-walid16/Crud-Project-Product-Management-System-" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="p-clients.webp" width="1440" height="810" loading="lazy" decoding="async" alt="Clients Management System form and client table with a saved order">
+          </div>
+          <div class="card-body">
+            <h3>Clients Management System</h3>
+            <p>A client records tool built on the same CRUD pattern, focused on forms, searchable tables and keeping the interface simple to use.</p>
+            <div class="tags">
+              <span class="chip">JavaScript</span><span class="chip">Bootstrap</span><span class="chip">CRUD</span>
+            </div>
+            <div class="card-links">
+              <a class="ghost" href="https://github.com/omar-walid16/Crud-Project-Clients-Management-System-" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="p-login.webp" width="1440" height="810" loading="lazy" decoding="async" alt="Smart Login System sign-in card with email and password fields">
+          </div>
+          <div class="card-body">
+            <h3>Smart Login</h3>
+            <p>A login and sign-out flow built to practise auth UI: field validation, session state and redirects after submit.</p>
+            <div class="tags">
+              <span class="chip">JavaScript</span><span class="chip">Auth UI</span><span class="chip">HTML/CSS</span>
+            </div>
+            <div class="card-links">
+              <a class="ghost" href="https://github.com/omar-walid16/Smart-Login" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">About</p>
+        <h2>Small sites, finished properly.</h2>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>I started with HTML, CSS and JavaScript, then moved into React and modern frontend tooling. Most of what I know came from building things end to end: a movies app that talks to a live API and handles login, a weather app, a few CRUD dashboards, and the backend that sits behind them.</p>
+          <p>I finished a frontend bootcamp and have built the nine projects below since — an online store, dashboards and the API behind one of them. I'd rather ship something small and solid than something large and broken.</p>
+        </div>
+        <div class="aside">
+          <h3>Why the code matters</h3>
+          <p>A site built on a few plain files loads fast, costs little to host, and stays easy to change later. That is how I build, so you are not stuck with a page nobody can touch.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Skills</p>
+        <h2>The tools I actually use.</h2>
+      </div>
+      <div class="skill-groups">
+        <div class="skill-card">
+          <h3><em aria-hidden="true"></em>Frontend</h3>
+          <div class="tags">
+            <span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript (ES6+)</span>
+            <span class="chip">React.js</span><span class="chip">TypeScript</span><span class="chip">Sass</span>
+            <span class="chip">Bootstrap 5</span><span class="chip">jQuery</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3><em aria-hidden="true"></em>Tools &amp; practice</h3>
+          <div class="tags">
+            <span class="chip">Git &amp; GitHub</span><span class="chip">REST APIs</span><span class="chip">Responsive design</span>
+            <span class="chip">Performance</span><span class="chip">Accessibility basics</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3><em aria-hidden="true"></em>How I work</h3>
+          <div class="tags">
+            <span class="chip">Problem solving</span><span class="chip">Teamwork</span><span class="chip">Fast learner</span>
+            <span class="chip">Clear updates</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Services</p>
+        <h2>What I can build for you.</h2>
+      </div>
+      <div class="services">
+        <div class="svc">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M6.5 6.5h.01M9 6.5h.01"/></svg></div>
+          <h3>Websites &amp; small web apps</h3>
+          <p>Landing pages, business sites and dashboards — in React or plain HTML, CSS and JavaScript, whichever fits the job.</p>
+        </div>
+        <div class="svc">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 8l-4 4 4 4"/><path d="M15 8l4 4-4 4"/></svg></div>
+          <h3>Design to code</h3>
+          <p>Send a Figma file, a wireframe or a site you like. You get a pixel-accurate, responsive build that matches it.</p>
+        </div>
+        <div class="svc">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2L4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5z"/></svg></div>
+          <h3>Speed &amp; cleanup</h3>
+          <p>Slow page, broken layout on mobile, too many libraries? I fix the causes instead of adding more code on top.</p>
+        </div>
+        <div class="svc">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="13" height="10" rx="1.5"/><path d="M6 19h6"/><rect x="16.5" y="10" width="5" height="9" rx="1.5"/></svg></div>
+          <h3>Responsive fixes</h3>
+          <p>One clean layout from a 320px phone up to a desktop screen, tested at the widths your visitors actually use.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Pricing</p>
+        <h2>Starting points, not surprises.</h2>
+        <p>Each plan is a starting price for a typical project. Tell me the scope and you get a fixed quote before any work starts.</p>
+      </div>
+      <div class="plans">
+        <div class="plan">
+          <h3>Starter</h3>
+          <div class="price">$10 <small>starting</small></div>
+          <ul>
+            <li>Up to 5 pages</li>
+            <li>Mobile responsive</li>
+            <li>Basic SEO setup</li>
+            <li>Custom domain connected</li>
+            <li>Animations &amp; hover states</li>
+          </ul>
+          <a class="btn btn-ghost" href="https://wa.me/201025244641?text=Hi%20Omar%2C%20I%27m%20interested%20in%20the%20Starter%20plan.">Choose Starter</a>
+        </div>
+        <div class="plan featured">
+          <span class="badge">Most popular</span>
+          <h3>Professional</h3>
+          <div class="price">$25 <small>starting</small></div>
+          <ul>
+            <li>Up to 15 pages</li>
+            <li>Advanced SEO setup</li>
+            <li>Mobile responsive</li>
+            <li>Custom domain connected</li>
+            <li>Animations &amp; effects</li>
+            <li>API integration</li>
+          </ul>
+          <a class="btn btn-primary" href="https://wa.me/201025244641?text=Hi%20Omar%2C%20I%27m%20interested%20in%20the%20Professional%20plan.">Choose Professional</a>
+        </div>
+        <div class="plan">
+          <h3>Enterprise</h3>
+          <div class="price">$50 <small>starting</small></div>
+          <ul>
+            <li>Unlimited pages</li>
+            <li>Full SEO strategy</li>
+            <li>Mobile responsive</li>
+            <li>Custom domain connected</li>
+            <li>Advanced animations</li>
+            <li>Full API integration</li>
+            <li>Dedicated support</li>
+          </ul>
+          <a class="btn btn-ghost" href="https://wa.me/201025244641?text=Hi%20Omar%2C%20I%27m%20interested%20in%20the%20Enterprise%20plan.">Choose Enterprise</a>
+        </div>
+      </div>
+      <p class="plan-note">Not sure which plan fits? <a href="#contact" style="color:var(--mint);font-weight:600">Send me the details</a> and I'll quote it.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Contact</p>
+        <h2>Let's work together.</h2>
+        <p>Have a project, a broken page, or just a question? WhatsApp is the fastest way to reach me.</p>
+      </div>
+      <div class="contact-grid">
+        <a class="contact-card" href="https://wa.me/201025244641">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.4 7.5L3.5 20.5l1.6-4.4a8.5 8.5 0 1 1 15.4-4.6z"/><path d="M8.7 8.4c.3-.5.9-.6 1.2-.1l.8 1.4c.2.3.1.6-.1.9l-.4.4c.5 1 1.3 1.8 2.3 2.3l.4-.4c.3-.3.6-.3.9-.1l1.4.8c.5.3.4.9-.1 1.2-.7.4-1.6.6-2.4.3-2-.7-3.5-2.2-4.2-4.2-.3-.8-.1-1.7.3-2.4z"/></svg></div>
+          <div><h3>WhatsApp</h3><p><b>+20 102 524 4641</b><br>Best for quick questions</p></div>
+        </a>
+        <a class="contact-card" href="mailto:omarwalid20099@gmail.com">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></div>
+          <div><h3>Email</h3><p><b>omarwalid20099@gmail.com</b><br>Best for briefs and files</p></div>
+        </a>
+        <a class="contact-card" href="tel:+201025244641">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.4a11 11 0 0 0 5.1 5.1l1.4-2 4 1.5v3c0 1.1-.9 2-2 2A15.5 15.5 0 0 1 4.5 5.5c0-1.1.9-2 2-2z"/></svg></div>
+          <div><h3>Phone</h3><p><b>+20 102 524 4641</b><br>Sun–Thu, 9 AM – 6 PM</p></div>
+        </a>
+        <a class="contact-card" href="https://www.google.com/maps/search/?api=1&amp;query=Shebin+El+Kom%2C+Egypt">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-5.7 7-11a7 7 0 1 0-14 0c0 5.3 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
+          <div><h3>Based in</h3><p><b>Shebin El Kom, Egypt</b><br>Open to remote work</p></div>
+        </a>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/omar-walid16" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/omar-walid-b96a09363/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.instagram.com/omar_walid299/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year">2026</span> Omar Walid. All rights reserved.</span>
+  </div>
+</footer>
+
+<script>
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+      burger.textContent = '☰';
+    }
+  });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  var links = [].slice.call(nav.querySelectorAll('a'));
+  var sections = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        links.forEach(function (a) { a.classList.remove('active'); });
+        var i = sections.indexOf(entry.target);
+        if (i > -1) links[i].classList.add('active');
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function (s) { if (s) io.observe(s); });
+  }
+</script>
+</body>
+</html>
+
