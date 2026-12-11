@@ -13,3 +13,5 @@ Source files for Omar Walid's portfolio site.
 ## Deploying
 
 Static site: no build step. Deploy the files as they are.
+
+Pushes to `main` deploy to production automatically through Vercel.
